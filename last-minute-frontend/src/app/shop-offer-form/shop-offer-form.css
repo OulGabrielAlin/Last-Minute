@@ -1,0 +1,102 @@
+.form {
+    position: fixed;
+    inset: 0;
+    background: var(--overlay-bg);
+    backdrop-filter: var(--overlay-blur);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.form-content {
+    background: var(--bg-color);
+    border-radius: var(--radius-l);
+    box-shadow: var(--shadow-card);
+    padding: 0;
+    width: 100%;
+    max-width: 640px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.form-content h2 {
+    position: static;
+    background: transparent;
+    padding: var(--space-xl) var(--space-xl) var(--space-s);
+    margin: 0;
+    text-align: left;
+}
+
+.form-content * {
+    box-sizing: border-box;
+}
+
+.form-content .form-card {
+    max-width: 100%;
+    padding: 0 var(--space-xl) var(--space-xl);
+}
+
+.section-divider {
+    border: none;
+    border-top: 2px solid var(--border-color);
+    margin: var(--space-s) 0;
+}
+
+.products-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-m);
+    max-height: 320px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: var(--space-m);
+    margin-top: var(--space-s);
+}
+
+.form-actions .button {
+    width: auto;
+    padding: 0.5rem 1rem;
+    white-space: nowrap;
+}
+
+.button.cancel{
+    background: var(--disabled-color);
+    color: white;
+}
+
+.button.cancel:hover:not(:disabled) {
+    opacity: 0.9;
+}
+
+.form-content::-webkit-scrollbar {
+    width: 10px;
+}
+.form-content::-webkit-scrollbar-track {
+    background: transparent;
+}
+.form-content::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 4px;
+}
+.form-content::-webkit-scrollbar-thumb:hover {
+    background: #bbb;
+}
+
+app-shop-dashboard-search-bar {
+    display: block;
+    width: 100%;
+}
+
+app-shop-dashboard-search-bar ::ng-deep .search-bar,
+app-shop-dashboard-search-bar ::ng-deep input {
+    width: 100% !important;
+    max-width: 100% !important;
+}

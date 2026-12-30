@@ -1,0 +1,176 @@
+.filters-overlay {
+  position: absolute;
+  top: var(--space-m);
+  right: var(--space-m);
+  z-index: 1000;
+  width: 260px;
+  padding: var(--space-m);
+  background: var(--bg-color);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow-card);
+}
+
+.filters-overlay h3 {
+  margin-top: 0;
+  margin-bottom: var(--space-s);
+  font-size: 1.1rem;
+  color: var(--primary-color);
+}
+
+.filter-section {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--space-m);
+}
+
+.filter-section:last-of-type {
+  margin-bottom: 0;
+}
+
+.filter-section input[type="range"] {
+  width: 100%;
+  display: block;
+  margin-top: 4px;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--text-color);
+  gap: 6px;
+}
+
+.categories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 180px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: var(--text-color);
+  transition: color var(--transition-fast);
+}
+
+.checkbox-label:hover {
+  color: var(--primary-color);
+}
+
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: var(--secondary-color);
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+
+.filters-overlay button {
+  width: 100%;
+  margin-top: var(--space-m);
+}
+
+.price-input {
+  width: 70px;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-m);
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.price-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 1px var(--accent-color);
+}
+
+.price-unit {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.toggle-container .section-label {
+  margin-bottom: 0;
+}
+
+.switch-button {
+  position: relative;
+  display: inline-block;
+  width: 80px;
+  height: 28px;
+  user-select: none;
+}
+
+.switch-button input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.switch-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: var(--border-color);
+  border-radius: var(--radius-s);
+  display: flex;
+  align-items: center;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.switch-label-yes,
+.switch-label-no {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  z-index: 1;
+}
+
+.switch-label-no {
+  background-color: var(--error-color);
+  color: white;
+  box-shadow: -1px 0 2px rgba(0, 0, 0, 0.15);
+}
+
+.switch-label-yes {
+  background-color: transparent;
+  color: var(--text-muted);
+  box-shadow: none;
+}
+
+.switch-button input:checked + .switch-slider .switch-label-yes {
+  background-color: var(--secondary-color);
+  color: white;
+  box-shadow: 1px 0 2px rgba(0, 0, 0, 0.15);
+}
+
+.switch-button input:checked + .switch-slider .switch-label-no {
+  background-color: transparent;
+  color: var(--text-muted);
+  box-shadow: none;
+}
